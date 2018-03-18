@@ -24,7 +24,7 @@ Once it in the scene,you can proceed to make it pretty by setting up materials a
 ![](https://image.ibb.co/eP9UaH/5.png)
 
 Now with prefab selected, assign it to an Asset Bundle int the Bottom Right screen. Now that you have an Asset Bundle Created with a prefab assigned to it, now is the time build it. For reasons I'm yet to grasp, this can only be done by means of the script. Create a folder inside the Assets, called **Editor**. Then inside Editor folder create a C# Script and name it whatever you want. Lets ignore the fact that C# is not a scripting language... 
-Open the the crea .cs file and paste the following code into it
+Open the the created.cs file and paste the following code into it
 
 ```C#
 using UnityEditor;
@@ -43,7 +43,7 @@ public class CreateAssetBundles
 
 }
 ```
-The way this thing works, is that it'll add Build Bundle prompt under Assets and Right click menu for assets. The button initiates Unity Editors BuildPipeline.BuildAssetBundles() method which will build a bundle and place it at a path specified in **assetBundleDirectory **string. The path is relative to projects folder. Do note, the the specified path must exist, or script will spit an error. Of course, you can add the code that would create folder if it doesn't exist, but it's up to you.
+The way this thing works, is that it'll add Build Bundle prompt under Assets and Right click menu for assets. The button initiates Unity Editors BuildPipeline.BuildAssetBundles() method which will build a bundle and place it at a path specified in **assetBundleDirectory** string. The path is relative to projects folder. Do note, the the specified path must exist, or script will spit an error. Of course, you can add the code that would create folder if it doesn't exist, but it's up to you.
 
 Save the script file and right click on your prefab:
 ![](https://image.ibb.co/hOAD2x/6.png)
