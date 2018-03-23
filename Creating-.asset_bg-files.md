@@ -48,16 +48,16 @@ The way this thing works, is that it'll add Build Bundle prompt under Assets and
 Save the script file and right click on your prefab:
 ![](https://image.ibb.co/hOAD2x/6.png)
 
-Wait till it's done, and navigate to the folder you've specified in **assetBundleDirectory **. Since I've placed into the folder that is inside Assets folder, i can use Show In Explorer button, that Unity explorer has for quick access.
+Wait till it's done, and navigate to the folder you've specified in **assetBundleDirectory**. Since I've placed into the folder that is inside Assets folder, i can use Show In Explorer button, that Unity explorer has for quick access.
 ![](https://image.ibb.co/dmArpc/7.png)
 
 In addition to you bundle that script will also generated 3 files with extensions .meta .manifest and .manifest.meta None of which you should care about, and the bundle itself will have no extension at all. Copy/move it to you Mod folder, and give it extension of **.asset_bg** 
 
-Now it's time to create a entry in phot_bg_object_list.nei in order to load out file into the game as background object. For that we're going to utilize nei append functionality of ModLoader that support that particular .nei file.
-Using Sybaris Arc Editor export phot_bg_object_list.nei into Mod/PhotoBG_OBJ_NEI and new it according to ModLoader's specification. In this example I"m going with phot_bg_object_list_hammer.nei. Now it's time to edit the thing, using NEI editor within Sybaris Arc Editor:
+Now it's time to create a entry in phot_bg_object_list.nei in order to load out file into the game as background object. For that we're going to utilize nei append functionality of ModLoader that supports that particular .nei file.
+Using Sybaris Arc Editor export phot_bg_object_list.nei into Mod/PhotoBG_OBJ_NEI and name it according to ModLoader's specification. In this example I'm going with phot_bg_object_list_hammer.nei. Now it's time to edit the thing, using NEI editor within Sybaris Arc Editor:
 https://image.ibb.co/egxt2x/8.png
 
-Since we don't need any of this entries, the fastest way to remove them is to Export the contents as .csv file, remove all EXCEPT first row, save and import edited .csv file int our .nei.
+Since we don't need any of this entries, the fastest way to remove them is to Export the contents as .csv file, remove all EXCEPT first row, save and import edited .csv file into our .nei.
 ![](https://image.ibb.co/gXKHUc/9.png)
 ![](https://image.ibb.co/jbY0hx/10.png)
 
@@ -73,7 +73,7 @@ Now, add a new row and lets get to editing:
 
 4 - is the name of referenced prefab or asset.bg file without extension.
 
-And the last row should be left empty as it's a way for KISS to disable objects if the user doesn't have proper DLC installed. Do note, if you wish to ad you custom Back Ground by appending to phot_bg_list.nei it has specific columns for prefabs and asset bundles! Prefab refers to the files inside resources.assets file, and asset bundle refers to .asset_bg files.
+And the last row should be left empty as it's a way for KISS to disable objects if the user doesn't have proper DLC installed. Do note, if you wish to add you custom Background by appending to phot_bg_list.nei it has specific columns for prefabs and asset bundles! Prefab refers to the files inside resources.assets file, and asset bundle refers to .asset_bg files.
 
 Once you're done, boot the game and have fun with it:
 ![](https://image.ibb.co/hadBpc/12.png)
