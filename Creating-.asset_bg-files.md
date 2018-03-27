@@ -1,5 +1,5 @@
 # Introduction to asset_bg files
-In COM3D2 the character-related models are stored in .model, while all other things are either loaded as Unity Prefabs from resources.assets or from .asset_bg files (well, lets ignore the par that COM doesn't have any relevant .asset_bg files, yet). This means on have to use .asset_bg files in order to add stuff to say Photo Mode, for use as Backgrounds or Props. What is .aset_bg file? Actually, it's nothing special, it's just Unity Asset Bundle with different file .asset_bg file extension. I'm not sure as to why KISS doesn't allow modders to load .asset_bgfile, but can't say I care for their reasoning on this matter, hence ModLoader enables loading of .asset_bg files from Mod folder.
+In COM3D2 the character-related models are stored in .model, while all other things are either loaded as Unity Prefabs from resources.assets or from .asset_bg files (well, lets ignore the part that COM doesn't have any relevant .asset_bg files, yet). This means one have to use .asset_bg files in order to add stuff to say Photo Mode, for use as Backgrounds or Props. What is .aset_bg file? Actually, it's nothing special, it's just Unity Asset Bundle with different file extension changed to .asset_bg . I'm not sure as to why KISS doesn't allow modders to load .asset_bg files, but can't say I care for their reasoning on this matter, hence ModLoader enables loading of .asset_bg files from Mod folder.
 
 For the time being, COM3D2 only allows loading of Asset Bundles built in Unity Editor 5.6.4, meaning you can't rip CM3D2 bundles for use in COM3D2. Well, they will be loaded, but because this version of unity doesn't like legacy bundles (CM3D2 uses Unity bundles from 4.6.9 to 5.3.5), the loaded mesh materials won't load properly.
 
@@ -51,11 +51,12 @@ Save the script file and right click on your prefab:
 Wait till it's done, and navigate to the folder you've specified in **assetBundleDirectory**. Since I've placed into the folder that is inside Assets folder, i can use Show In Explorer button, that Unity explorer has for quick access.
 ![](https://image.ibb.co/dmArpc/7.png)
 
-In addition to you bundle that script will also generated 3 files with extensions .meta .manifest and .manifest.meta None of which you should care about, and the bundle itself will have no extension at all. Copy/move it to you Mod folder, and give it extension of **.asset_bg** 
+In addition to your bundle that script will also generated 3 files with extensions .meta .manifest and .manifest.meta None of which you should care about, and the bundle itself will have no extension at all. Copy/move it to you Mod folder, and give it extension of **.asset_bg** 
 
 Now it's time to create a entry in phot_bg_object_list.nei in order to load out file into the game as background object. For that we're going to utilize nei append functionality of ModLoader that supports that particular .nei file.
-Using Sybaris Arc Editor export phot_bg_object_list.nei into Mod/PhotoBG_OBJ_NEI and name it according to ModLoader's specification. In this example I'm going with phot_bg_object_list_hammer.nei. Now it's time to edit the thing, using NEI editor within Sybaris Arc Editor:
-https://image.ibb.co/egxt2x/8.png
+Using Sybaris Arc Editor export phot_bg_object_list.nei into Mod/PhotoBG_OBJ_NEI and name it according to ModLoader's specification. In this example I'm going with phot_bg_object_list_hammer.nei. Now it's time to edit the thing, using NEI editor within Sybaris Arc Editor:]
+
+![](https://image.ibb.co/egxt2x/8.png)
 
 Since we don't need any of this entries, the fastest way to remove them is to Export the contents as .csv file, remove all EXCEPT first row, save and import edited .csv file into our .nei.
 ![](https://image.ibb.co/gXKHUc/9.png)
