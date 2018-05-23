@@ -3,6 +3,7 @@ In COM3D2 the character-related models are stored in .model, while all other thi
 
 For the time being, COM3D2 only allows loading of Asset Bundles built in Unity Editor 5.6.4, meaning you can't rip CM3D2 bundles for use in COM3D2. Well, they will be loaded, but because this version of unity doesn't like legacy bundles (CM3D2 uses Unity bundles from 4.6.9 to 5.3.5), the loaded mesh materials won't load properly.
 
+
 # Building Asset Bundles
 First of all, we need a model we want to put into the game.
 I'm going to go with this simple hammer:
@@ -72,9 +73,10 @@ Now, add a new row and lets get to editing:
 
 3 - is the name of the object as it'll appear in the game
 
-4 - is the name of referenced prefab or asset.bg file without extension.
+4 - is the name of referenced prefab or asset_bg file without extension.
 
-And the last row should be left empty as it's a way for KISS to disable objects if the user doesn't have proper DLC installed. Do note, if you wish to add you custom Background by appending to phot_bg_list.nei it has specific columns for prefabs and asset bundles! Prefab refers to the files inside resources.assets file, and asset bundle refers to .asset_bg files.
+And the last row should be left empty as it's a way for KISS to disable objects if the user doesn't have proper DLC installed. 
+**Note** Newer versions of this files (since game version 1.13 or maybe a bit earlier) has 4th column split into 2 with one dedicated to prefabs and the other is for .asset_bg files, however ModLoader makes either choice valid. 
 
 Once you're done, boot the game and have fun with it:
 ![](https://image.ibb.co/hadBpc/12.png)
